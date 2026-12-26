@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alideldel6767-web.github.io/Melliguard/sitemap.xml
