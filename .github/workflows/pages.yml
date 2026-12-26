@@ -28,10 +28,6 @@ jobs:
             "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/tarball/$GITHUB_SHA" \
             --output /tmp/site-source.tar.gz
           tar -xzf /tmp/site-source.tar.gz --strip-components=1 -C site
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
