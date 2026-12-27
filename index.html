@@ -6,6 +6,12 @@
 <meta name="theme-color" content="#060b13"/>
 <meta name="description" content="ملی‌گارد — مرکز فرماندهی ضدتقلب و پایش ریسک (محیط نمایشی با داده مصنوعی)"/>
 <title>ملی‌گارد | مرکز فرماندهی ضدتقلب</title>
+<meta name="application-name" content="ملی‌گارد"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-title" content="ملی‌گارد"/>
+<link rel="icon" type="image/png" sizes="32x32" href="icons/app-icon-32.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="icons/app-icon-180.png"/>
+<link rel="manifest" href="manifest.webmanifest"/>
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAgCAMAAAA/gEgKAAAB+FBMVEVPTU1qXUJ1ZkUrMD03PkWThVbNt2mjjliUbTRlVTuyn13RuWqrml9WSThkaFc2OT+3qGiTbjV0ZEDVvmuvomRlX0vEpFGtgDSFZDLAm0vRv3FeWUmMgVrGmUc/PTzHp2mEe1pWVkq7pFp9bEKSf01cW0xdXVCYcjWffj+dl2RmUjRkYlVmXkjXxXCldS2Rcz2hm4OSe1Gqk1SlmHiOgVuRim/Iqlm6nlTMuG+bj1uFdEq0iT2TgVGEYzW6kka9jjyzfzLnznT4z3X523rr1HX64n3tp2PokFfwt2nzxG/l0HTcxWvQplamnYaonYplYlKVkH3a1sj5+vX2+PTRsltdXliblobEu6Po5NX1+fvYt13VumN3blGSjXnz8OPt6Na0mWb08+va0bdsaVuhmX74+vmbmZC8urKkoY+Ti3Xu5s1UWFgrOU57hJK1sruelXq3p4SMe1aAemR9hY9seImXnajx29zptbmip7Frdoh2dGfFt5vW2+FzfY3opqvpoaXV2NyYoKpoZVXNsFthaXPt8fTMztDplJnplJjz9fKniknVx6bngYewo3e6tJ7FwbR8dVvz3+Dnc3i0rZrLnFXW1Mzk4td8e3D49+3b0rrm5+XAvrLSzcOHhHdra2Hf4NjRuJHLlTrd29OopqiqkWrRyr2zl1rKwqlfYsxdAAAAQXRSTlMAY1cMOYTq7X01ue6wTmwi5pip886M/sqG+v56fv0T/krM/dTmpfGl1dGB9aT+pfn+/v7+/fz9/fXAxebYRPP1vs8hJ8IAAAABb3JOVAHPoneaAAACeElEQVQoz2NgQABGJgYsgJmFlY2dg5MZXZyJi9vRydmFm4cXVZyP29XJzd3DzdmZG9k8fn5eNldnT09PD1dXAUZGFrjxgkJ8fMIu3CIi3C7coiJi4vxQCQlJKSF+aRl+FhYWVj4JWS9ZqD1y4t7yEkDXKCgqKgCNFfdRYgK7jZ9XWUVITk5BVc3XT01VQY5FSEVdHWQYk4amhKiWon9AYFBwYIC2oqiOiq6sBFBCL0RYPzQsPCI4EgiCI8IN/PWjogXBNkTHxAZFRgbFxcfHAWWDwgxllTiAEupGCbGxQYlJBsmhockpSYmpAWnGJtIsDIxCpukZmVkp2Tm5eXm5Odn5WQFp8mZi6gwS5hYFGYVFxSWlZeXlZRWVaVUmaT4h0RoM6iHeBdX+pTW1dfVAUFfb0NhULe/TLMigJ2ZWXdDS2pbb3lFX19GR29bZUlDdpcLCwKKc2dDdBNRR3tHT01Fe21DqH17QZcnIoGXZ29cfM6G4pGLipElAO3InxEyeEhJixSAh5p0wtakb4aru5H7ZaB91BkZZr4Rp0yfPmJkC8ceMydNnmTdbswBD08i4YXZyRGQwxOfxyelzDG1A0cgpZOA7a25sYiQYJAbMDZxiLsIJlOBV1jUPnzbPACyT6Dtv/oKFXrKMoIhVD/FKmLVoXmxEampE7LypsxJCQjTA0W5rbW66eNG0ucl9ffPmLpq5xJBdHZocWCRseo2WdqZXVaV3di8UE+CFpzpeDW/vZXOmLl++aKpsiJcdIzxdyXHYhywzSSjoXWZi1GynLoecnh3ErRSNja2EGDlskcUZ5FgY1cGAlx81WTOLstswMcvxqbBLQyUA3Vmt5S5fU0gAAAAASUVORK5CYII="/>
 <style>
 @font-face{font-family:Vazirmatn;font-style:normal;font-weight:400;font-display:swap;
@@ -1434,6 +1440,8 @@ window.MG = window.MG || {};
   window.COLS = COLS;
 })(window.MG);
 </script>
+<script>window.MG_LOGO = 'icons/app-icon-512.png';</script>
 <script>try{MG.boot();}catch(e){console.error(e);document.getElementById('root').innerHTML='<div style="padding:40px;font-family:Tahoma">خطا در بارگذاری سامانه: '+e.message+'</div>';}</script>
+<script>if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('./sw.js').catch((error) => console.error('Service worker registration failed:', error));</script>
 </body>
 </html>
