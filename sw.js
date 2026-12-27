@@ -1,5 +1,5 @@
 /* MelliGuard service worker - offline app shell */
-const CACHE = 'melliguard-v3-0-0';
+const CACHE = 'melliguard-v4-0-0';
 const ASSETS = ['./', './index.html', './manifest.webmanifest',
   './icons/logo-192.png', './icons/logo-512.png'];
 self.addEventListener('install', (e) => {
