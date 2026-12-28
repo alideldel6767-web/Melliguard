@@ -1,5 +1,5 @@
 /* MelliGuard service worker - offline app shell */
-const CACHE = 'melliguard-v4-0-1';
+const CACHE = 'melliguard-v4-0-2';
 const ASSETS = ['./', './index.html', './manifest.webmanifest',
   './icons/app-icon-32.png', './icons/app-icon-180.png', './icons/app-icon-192.png',
   './icons/app-icon-512.png', './icons/app-icon-512-maskable.png'];
